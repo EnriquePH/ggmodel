@@ -3,3 +3,7 @@
 .RData
 *.tar.gz
 ggmodel.Rcheck/
+.claude/
+
+# material antiguo, fuera del repositorio (HD750, 2026-11-18)
+old/
