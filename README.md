@@ -1,12 +1,10 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-<figure>
-<img src="https://img.shields.io/:license-mit-blue.svg" alt="License" />
-<figcaption aria-hidden="true">License</figcaption>
-</figure>
-
 # ggmodel
+
+[![R](https://img.shields.io/badge/R-%E2%89%A5%204.1.0-blue)](https://cran.r-project.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE.md)
 
 R package to `ggplot2` Machine Learning models: error rate and variable
 importance of `randomForest` models, and `caret` confusion matrices.

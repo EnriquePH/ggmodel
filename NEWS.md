@@ -1,3 +1,7 @@
+# ggmodel (development version)
+
+* The README shows two badges (R version, licence).
+
 # ggmodel 0.1.0
 
 * First CRAN release.
