@@ -25,7 +25,7 @@
 #' @importFrom ggplot2 geom_tile
 #' @importFrom ggplot2 theme
 #' @importFrom ggplot2 ggtitle
-#' @examplesIf requireNamespace("caret", quietly = TRUE) && requireNamespace("randomForest", quietly = TRUE)
+#' @examplesIf requireNamespace("caret") && requireNamespace("randomForest")
 #' set.seed(1)
 #' model <- randomForest::randomForest(Species ~ ., data = iris, ntree = 50)
 #' m <- caret::confusionMatrix(stats::predict(model), iris$Species)

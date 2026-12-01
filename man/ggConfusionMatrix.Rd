@@ -19,7 +19,7 @@ and the accuracy (as a percentage) and Cohen's kappa (a coefficient
 without units) in the title.
 }
 \examples{
-\dontshow{if (requireNamespace("caret", quietly = TRUE) && requireNamespace("randomForest", quietly = TRUE)) withAutoprint(\{ # examplesIf}
+\dontshow{if (requireNamespace("caret") && requireNamespace("randomForest")) withAutoprint(\{ # examplesIf}
 set.seed(1)
 model <- randomForest::randomForest(Species ~ ., data = iris, ntree = 50)
 m <- caret::confusionMatrix(stats::predict(model), iris$Species)
