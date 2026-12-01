@@ -1,3 +1,4 @@
+# (c) GGMODEL 2026
 #  ----------------------------------------------------------------------------
 #  ggmodel PACKAGE
 #  ggplot2 Machine Learning models

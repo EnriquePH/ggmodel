@@ -1,3 +1,4 @@
+# (c) GGMODEL 2026
 #  ----------------------------------------------------------------------------
 #  GGPLOT FOR PREDICTION MODELS
 #  File: ggmodel.R

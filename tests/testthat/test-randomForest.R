@@ -1,3 +1,4 @@
+# (c) GGMODEL 2026
 skip_if_not_installed("randomForest")
 
 set.seed(1)
