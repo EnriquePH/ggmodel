@@ -8,3 +8,5 @@
 ^cran-comments\.md$
 ^\.Rhistory$
 ^\.claude$
+^PROYECTO\.md$
+^TODO\.md$
