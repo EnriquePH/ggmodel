@@ -1,4 +1,5 @@
-# (c) GGMODEL 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2017 Enrique Pérez Herrero
 #  ----------------------------------------------------------------------------
 #  GGPLOT FOR PREDICTION MODELS
 #  File: ggmodel.R

@@ -1,5 +1,9 @@
 # ggmodel (development version)
 
+* Continuous integration on GitHub Actions: `R CMD check` on Linux, macOS and
+  Windows, and `lintr`.
+* The sources follow REUSE 3.3: SPDX headers with the holder of `LICENSE`,
+  `LICENSES/` and `REUSE.toml`; CI runs `reuse lint`.
 * The README shows two badges (R version, licence).
 
 # ggmodel 0.1.0

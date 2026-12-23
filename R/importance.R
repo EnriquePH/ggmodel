@@ -1,4 +1,5 @@
-# (c) GGMODEL 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2017 Enrique Pérez Herrero
 #  ----------------------------------------------------------------------------
 #  ggmodel PACKAGE
 #  ggplot2 Machine Learning models
@@ -16,8 +17,9 @@
 # Features with non-finite importance are dropped; if `num` is larger
 # than the number of features, all of them are returned.
 importance_data <- function(model, measure, num) {
-  if (!is.numeric(num) || length(num) != 1 || is.na(num) || num < 1 ||
-      num != round(num)) {
+  valid <- is.numeric(num) && length(num) == 1 && !is.na(num) &&
+    num >= 1 && num == round(num)
+  if (!valid) {
     stop("`num` must be a single positive whole number.", call. = FALSE)
   }
   imp <- model$importance
@@ -51,10 +53,14 @@ not_random_forest <- function(model) {
 importance_plot <- function(df, label) {
   Variable <- NULL
   Value <- NULL
-  ggplot2::ggplot(data = df, ggplot2::aes(
-    x = stats::reorder(Variable, Value),
-    y = Value,
-    fill = stats::reorder(Variable, Value))) +
+  ggplot2::ggplot(
+    data = df,
+    ggplot2::aes(
+      x = stats::reorder(Variable, Value),
+      y = Value,
+      fill = stats::reorder(Variable, Value)
+    )
+  ) +
     ggplot2::coord_flip() +
     ggplot2::xlab("") +
     ggplot2::ylab(label) +

@@ -10,3 +10,7 @@
 ^\.claude$
 ^PROYECTO\.md$
 ^TODO\.md$
+^\.github$
+^\.lintr$
+^LICENSES$
+^REUSE\.toml$

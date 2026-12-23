@@ -1,4 +1,5 @@
-# (c) GGMODEL 2026
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2017 Enrique Pérez Herrero
 #  ----------------------------------------------------------------------------
 #  ggmodel PACKAGE
 #  ggplot2 Machine Learning models
@@ -56,12 +57,15 @@ ggplotModel.randomForest <- function(model, ...) {
 
   ggplot2::ggplot() +
     ggplot2::ggtitle("Random Forest Model Error") +
-    ggplot2::geom_line(data = model_data[model_data$variable != "OOB", ],
-                       ggplot2::aes(x = Tree, y = Error, colour = variable)) +
+    ggplot2::geom_line(
+      data = model_data[model_data$variable != "OOB", ],
+      ggplot2::aes(x = Tree, y = Error, colour = variable)
+    ) +
     ggplot2::geom_line(
       data = model_data[model_data$variable == "OOB", ],
       ggplot2::aes(x = Tree, y = Error, colour = variable),
-      linewidth = 1) +
+      linewidth = 1
+    ) +
     ggplot2::scale_color_manual(values = color_values) +
     ggplot2::ylab("") +
     ggplot2::theme_minimal()
