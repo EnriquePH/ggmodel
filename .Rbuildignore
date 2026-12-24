@@ -16,3 +16,4 @@
 ^REUSE\.toml$
 ^Makefile$
 ^project\.mk$
+^\.lint-ignore$
